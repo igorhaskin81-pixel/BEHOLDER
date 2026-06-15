@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>BEHOLDER</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>BEHOLDER</h1>
+    <a class="discord-btn"
+href="https://discord.com/oauth2/authorize">
+    Login with Discord
+</a>
+    <p class="subtitle">
+        Оптимизация Windows под ваше железо
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>⚡ Оптимизация</h2>
+            <p>Настройка Windows для FPS и скорости</p>
+            <button>Запустить</button>
+        </div>
+
+        <div class="card">
+            <h2>🖥 Тест разрешения</h2>
+            <p id="resolution-text">
+                Нажмите кнопку
+            </p>
+            <button onclick="showResolution()">
+                Проверить
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>💻 Информация о ПК</h2>
+            <p id="pc-info">
+                Нажмите кнопку
+            </p>
+            <button onclick="showPCInfo()">
+                Показать
+            </button>
+        </div>
+
+    </div>
+
+    <a href="/about" class="about-btn">
+        О программе
+    </a>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
